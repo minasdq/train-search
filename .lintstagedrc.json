@@ -1,0 +1,11 @@
+{
+  "*.{js,mjs,cjs,ts,tsx}": [
+    "prettier --write",
+    "eslint --fix --max-warnings=0",
+    "cspell lint --no-must-find-files --no-progress"
+  ],
+  "*.{css,json,md}": [
+    "prettier --write",
+    "cspell lint --no-must-find-files --no-progress"
+  ]
+}

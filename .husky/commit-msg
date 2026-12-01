@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+if [ -x "$(command -v pnpm)" ]; then
+    pnpm commit-lint -- "$1"
+    exit $?
+fi
+
+if [ -x "$(command -v yarn)" ]; then
+    yarn commit-lint -- "$1"
+    exit $?
+fi
+
+if [ -x "$(command -v npm)" ]; then
+    npm run commit-lint -- "$1"
+    exit $?
+fi
+
+echo -e "\nPlease install yarn, pnpm, or npm"
+exit 1

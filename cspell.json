@@ -1,0 +1,22 @@
+{
+  "version": "0.2",
+  "language": "en,fa",
+  "import": ["@cspell/dict-fa-ir/cspell-ext.json"],
+  "dictionaryDefinitions": [
+    {
+      "name": "keywords",
+      "path": "./keywords.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["fa-ir", "keywords"],
+  "ignorePaths": [
+    "node_modules",
+    ".next",
+    "build",
+    "pnpm-lock.yaml",
+    "package-lock.json",
+    "next-env.d.ts",
+    "**/*.tsbuildinfo"
+  ]
+}

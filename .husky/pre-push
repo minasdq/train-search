@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+if [ -x "$(command -v pnpm)" ]; then
+    pnpm build
+    exit $?
+fi
+if [ -x "$(command -v yarn)" ]; then
+    yarn build
+    exit $?
+fi
+if [ -x "$(command -v npm)" ]; then
+    npm run build
+    exit $?
+fi
+echo -e "\nPlease install yarn, pnpm, or npm"
+exit 1

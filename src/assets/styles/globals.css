@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Vazirmatn;
+  src: url("/fonts/vazirmatn.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: Vazirmatn, ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-press: var(--accent-press);
+  --color-sun: var(--sun);
+  --color-on-sun: var(--on-sun);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #f3f6fa;
+  --surface: #ffffff;
+  --ink: #1c2836;
+  --muted: #66788a;
+  --line: #e3ebf3;
+  --accent: #1d74e0;
+  --accent-press: #1664c4;
+  --sun: #f6c945;
+  --on-sun: #1c2836;
+  --danger: #c43838;
+  --danger-soft: #fdeeee;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #0e141c;
+  --surface: #18222e;
+  --ink: #e8eef5;
+  --muted: #93a4b5;
+  --line: #2c3d50;
+  --accent: #4c9af2;
+  --accent-press: #3b86db;
+  --sun: #f6c945;
+  --on-sun: #1c2836;
+  --danger: #ff8f8f;
+  --danger-soft: #3a2222;
+}
+
+body {
+  margin: 0;
+  font-family: Vazirmatn, ui-sans-serif, system-ui, sans-serif;
+}
